@@ -1,5 +1,5 @@
 
-#auth API
+# auth API
 
 HTTP Method | Route | Description | Auth Required
 -- | -- | -- | --
@@ -10,7 +10,7 @@ GET | /auth/authentication | Checks if the user is authenticated and returns the
 POST | /auth/signout | Signs out the authenticated user. | Yes (JWT)
 
 
-#users API
+# users API
 
 HTTP Method | Route | Description | Auth Required
 -- | -- | -- | --
