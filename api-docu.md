@@ -1,4 +1,5 @@
 
+#auth API
 
 HTTP Method | Route | Description | Auth Required
 -- | -- | -- | --
@@ -7,4 +8,17 @@ POST | /auth/signup | Creates a new user account and returns the user informatio
 POST | /auth/signin | Signs in a user and returns the user information. | No
 GET | /auth/authentication | Checks if the user is authenticated and returns the user's data. | Yes (JWT)
 POST | /auth/signout | Signs out the authenticated user. | Yes (JWT)
+
+
+#users API
+
+HTTP Method | Route | Description | Auth Required
+-- | -- | -- | --
+GET | /users/whoami | Returns the current authenticated user. | Yes (AuthGuard)
+POST | /users/test | Logs a message to the console. | No
+GET | /users/:id | Get user by ID. | No
+GET | /users/intraId/:intraId | Get user by IntraId. | No
+GET | /users/nickname/:nickname | Get user by nickname. | No
+DELETE | /users/:id | Remove user by ID. | No
+PATCH | /users/:id | Update user by ID. | No
 
