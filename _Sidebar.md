@@ -1,1 +1,1 @@
-- api docu
+- [api docu](https://github.com/42daechoi/trenscendence/wiki/api-docu)
