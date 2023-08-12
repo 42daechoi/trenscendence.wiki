@@ -8,13 +8,13 @@ POST | /auth/signup | Creates a new user account and returns the user informatio
 POST | /auth/signin | Signs in a user and returns the user information. | No
 GET | /auth/authentication | Checks if the user is authenticated and returns the user's data. | Yes (JWT)
 POST | /auth/signout | Signs out the authenticated user. | Yes (JWT)
-
+GET | /auth/cookies | Checks if the user is authenticated and returns the user's JWT in cookie. | Yes (JWT)
 
 # users API
 
 HTTP Method | Route | Description | Auth Required
 -- | -- | -- | --
-GET | /users/whoami | Returns the current authenticated user. | Yes (AuthGuard)
+GET | /users/whoami | Returns the current authenticated user. | Yes (JWT)
 POST | /users/test | Logs a message to the console. | No
 GET | /users/:id | Get user by ID. | No
 GET | /users/intraId/:intraId | Get user by IntraId. | No
