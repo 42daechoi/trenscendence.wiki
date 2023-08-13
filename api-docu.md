@@ -22,3 +22,11 @@ GET | /users/nickname/:nickname | Get user by nickname. | No
 DELETE | /users/:id | Remove user by ID. | No
 PATCH | /users/:id | Update user by ID. | No
 
+# 2FA API
+
+| <div style="width: 50px">HTTP Method</div> | <div style="width: 100px">Route</div> | <div style="width: 300px">Description</div> | <div style="width: 100px">Auth Required</div> |
+| ----------- | -------------- | ------------------------------- | ------------- |
+POST | /2fa/register | Generates a 2FA secret and a QR code image. | Yes
+POST | /2fa/enable | Enables 2FA for the authenticated user. | Yes
+POST | /2fa/disable | Disables 2FA for the authenticated user. | Yes
+POST | /2fa/authenticate | Authenticates the user using 2FA. | Yes
