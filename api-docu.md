@@ -17,15 +17,15 @@ GET | /auth/cookies | Checks if the user is authenticated and returns the user's
 | ----------- | -------------- | ------------------------------- | ------------- |
 GET | /users/whoami | Returns the current authenticated user. | Yes (JWT) |
 POST | /users/test | Logs a message to the console. | No |
-GET | /users/:id | Get user by ID. | No
-GET | /users/intraId/:intraId | Get user by IntraId. | No
-GET | /users/nickname/:nickname | Get user by nickname. | No
-DELETE | /users/:id | Remove user by ID. | No
-PATCH | /users/:id | Update user by ID. | No
+GET | /users/:id | Get user by ID. | No|
+GET | /users/intraId/:intraId | Get user by IntraId. | No|
+GET | /users/nickname/:nickname | Get user by nickname. | No|
+DELETE | /users/:id | Remove user by ID. | No|
+PATCH | /users/:id | Update user by ID. | No|
 
 # 2FA API
-
-| <div style="width: 50px">HTTP Method</div> | <div style="width: 100px">Route</div> | <div style="width: 300px">Description</div> | <div style="width: 100px">Auth Required</div> |
+HTTP Method | Route | Description | Auth Required
+-- | -- | -- | --
 | ----------- | -------------- | ------------------------------- | ------------- |
 POST | /2fa/register | Generates a 2FA secret and a QR code image. | Yes
 POST | /2fa/enable | Enables 2FA for the authenticated user. | Yes
