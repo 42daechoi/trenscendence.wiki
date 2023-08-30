@@ -30,3 +30,30 @@ POST | /2fa/register | Generates a 2FA secret and a QR code image. | Yes (JWT)
 POST | /2fa/enable | Enables 2FA for the authenticated user. | Yes (JWT)
 POST | /2fa/disable | Disables 2FA for the authenticated user. | Yes (JWT)
 POST | /2fa/authenticate | Authenticates the user using 2FA. | Yes (PARTIAL JWT)
+
+# Game API
+
+| HTTP Method | Route                 | Description                                      | Auth Required |
+|-------------|-----------------------|--------------------------------------------------|---------------|
+| GET         | /game/gameStats/my    | Get game statistics for the authenticated user  | Yes (JWT)     |
+| GET         | /game/gameStats/id/:userId | Get game statistics for a user by their ID  | Yes (JWT)     |
+| GET         | /game/gameStats/leaderBoard | Get the leaderboard of top ranker users  | No            |
+|             |                       | based on XP                                      |               |
+
+Explanation:
+
+1. **GET /game/gameStats/my**: Get game statistics for the authenticated user.
+   - Description: Retrieves game statistics for the currently authenticated user.
+   - Auth Required: Yes (JWT token required for authentication).
+
+2. **GET /game/gameStats/id/:userId**: Get game statistics for a user by their ID.
+   - Description: Retrieves game statistics for a specific user based on their user ID.
+   - Parameters:
+     - `userId`: User's ID to retrieve game statistics for.
+   - Auth Required: Yes (JWT token required for authentication).
+
+3. **GET /game/gameStats/leaderBoard**: Get the leaderboard of top ranker users based on XP.
+   - Description: Retrieves the leaderboard of top users based on their XP. Returns an array of users with the highest XP values.
+   - Auth Required: No authentication required.
+
+Please note that in the `/game/gameStats/my` and `/game/gameStats/id/:userId` endpoints, the user ID and user statistics are returned based on the user's authentication status and provided ID, respectively. In the `/game/gameStats/leaderBoard` endpoint, the leaderboard of users with the highest XP is returned, and no authentication is required for this endpoint.
